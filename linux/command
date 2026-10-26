@@ -89,6 +89,9 @@ groupadd <groupName>
 useradd -g <groupName> <userName>
 : useradd -g webadm uapproval
 
+# 유저 패스워드 변경
+sudo passwd <userName>
+
 # CPU 사용률
 top -bn1 | grep "Cpu(s)" | awk '{print("CPU Usage : %.1f%%\n", 100-$8)}'
 
