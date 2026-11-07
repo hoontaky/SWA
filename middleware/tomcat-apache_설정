@@ -6,5 +6,5 @@
 : maxConnections 8192
 
 - WEB의 workers.properties
-: worker.tomcat.connection_pool_size=500(maxThreads와 동일하게 설정)
-: worker.tomcat.connection_pool_timetout=120
+: worker.{tomcat_name}.connection_pool_size=500(maxThreads와 동일하게 설정)
+: worker.{tomcat_name}.connection_pool_timetout=120
