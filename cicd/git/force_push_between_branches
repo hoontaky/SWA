@@ -1,0 +1,16 @@
+#원천 브랜치 clone
+git clone -b <원천 브랜치> <git-url>
+
+#프로젝트로 이동
+cd <git-project>
+
+#강제 push
+git push origin <원천 브랜치>:<대상 브랜치> -f
+
+------------------------- for example -------------------------
+
+git clone -b dev http://xxxx/git/app/project.git
+
+cd project
+
+git push origin dev:stg -f
