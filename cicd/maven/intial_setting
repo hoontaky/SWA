@@ -14,6 +14,9 @@
  
  1-2. mirror 정보 등록
  : 연동할 nexus 정보 작성
+ : settings.xml에 <mirrorOf>*</mirrorOf>(별표)가 설정되어 있다면, pom.xml에 아무리 <repository>를 추가해도 모든 요청을 <mirror>가 가로채 넥서스로 보냅니다.
+ : 사내 넥서스를 쓰면서 특정 외부 <repository>도 함께 써야 한다면, settings.xml의 <mirrorOf>를 아래와 같이 예외 처리(!)해야 pom.xml의 저장소가 정상 작동합니다.
+   > <mirrorOf>*,!특정-저장소-ID</mirrorOf>
  <mirrors>
    <mirror>
      <id>nexus</id>
